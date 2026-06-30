@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CocoFlow · Course Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Skip to main content link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header / Top Navigation Bar -->
+    <header class="topbar" id="topbar">
+      <div class="container topbar__inner topbar__inner--all">
+        <!-- Left Navigation (Logo & Breadcrumb) -->
+        <div class="navleft" aria-label="Global navigation">
+
+        <!-- Back Button -->
+        <button class="back-btn" type="button" aria-label="Go back to previous page" onclick="window.history.back()">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M14.5 6.3a1 1 0 0 1 0 1.4L10.2 12l4.3 4.3a1 1 0 1 1-1.4 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.4 0Z" />
+          </svg>
+          <span>Back</span>
+        </button>
+
+          <a class="brand brand--link" href="./index.html" aria-label="CocoFlow home">
+            <div class="brand__logo">CocoFlow</div>
+          </a>
+
+          <!-- Breadcrumb Navigation -->
+          <nav class="menu" aria-label="Breadcrumb">
+            <div class="crumb">
+              <a class="crumb__link" href="./index.html">Explore</a>
+              <span class="crumb__sep">›</span>
+              <a class="crumb__link" href="./Allcourse.html">All Courses</a>
+              <span class="crumb__sep">›</span>
+              <span class="crumb__current" aria-current="page">AI Agents Professional Certificate</span>
+            </div>
+          </nav>
+        </div>
+
+        <!-- Center: Search Bar -->
+        <div class="topsearch" role="search" aria-label="Global course search">
+          <input
+            id="searchInput"
+            class="topsearch__input"
+            type="text"
+            placeholder="Search courses, skills, providers…"
+            autocomplete="off"
+            aria-label="Search for courses"
+          />
+          <button class="topsearch__btn" id="searchButton" type="button" aria-label="Search courses">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+              <path
+                d="M10.5 3a7.5 7.5 0 1 0 4.61 13.42l4.23 4.23a1 1 0 0 0 1.42-1.42l-4.23-4.23A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11a5.5 5.5 0 0 1 0-11Z"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Right Navigation (Account & Utilities) -->
+        <div class="navright" aria-label="Account and utilities">
+          <button class="iconbtn" type="button" aria-label="Change language">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon icon--muted">
+              <path
+                d="M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20Zm7.93 9h-3.17a15.7 15.7 0 0 0-1.13-5.02A8.02 8.02 0 0 1 19.93 11ZM12 4c.8 0 1.84 1.3 2.55 4H9.45C10.16 5.3 11.2 4 12 4ZM4.07 13h3.17c.22 1.78.68 3.52 1.13 5.02A8.02 8.02 0 0 1 4.07 13ZM7.24 11H4.07a8.02 8.02 0 0 1 4.3-5.02c-.45 1.5-.91 3.24-1.13 5.02Zm2.21 2h5.1c-.32 2.1-1.22 5-2.55 5c-1.33 0-2.23-2.9-2.55-5Zm7.31 0h3.17a8.02 8.02 0 0 1-4.3 5.02c.45-1.5.91-3.24 1.13-5.02Zm-7.31-2c.32-2.1 1.22-5 2.55-5c1.33 0 2.23 2.9 2.55 5h-5.1Z"
+              />
+            </svg>
+          </button>
+          <button class="iconbtn" type="button" aria-label="View notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon icon--muted">
+              <path
+                d="M12 22a2.2 2.2 0 0 0 2.2-2.2h-4.4A2.2 2.2 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5-6.7V3a2 2 0 1 0-4 0v1.3A7 7 0 0 0 5 11v5l-1.6 1.6a1 1 0 0 0 .7 1.7h15.8a1 1 0 0 0 .7-1.7L19 16Z"
+              />
+            </svg>
+          </button>
+          <button class="avatar-btn" type="button" aria-label="User menu"><a href="./User.html">
+            <div class="avatar" style="display: flex; justify-content: center; align-items: center;text-align: center;">A</div></a>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Course Banner Section -->
+      <section class="section section--hero">
+        <div class="container">
+          <div class="course-banner">
+            <div class="course-banner__eyebrow">Professional Certificate</div>
+            <h1 class="course-banner__title">Build Powerful AI Agents with OpenAI Tools Professional Certificate</h1>
+            <p class="course-banner__subtitle">
+              Join a practical course designed to help you build intelligent AI agents, connect them with real tools, and deploy automation workflows that solve business problems.
+            </p>
+
+            <!-- Course Key Information Grid -->
+            <div class="course-banner__grid">
+              <div class="course-banner__item">
+                <span class="course-banner__label">Instructor</span>
+                <strong>Professionals from the Industry</strong>
+              </div>
+              <div class="course-banner__item">
+                <span class="course-banner__label">Enrolled</span>
+                <strong>214 already enrolled</strong>
+              </div>
+              <div class="course-banner__item course-banner__item--accent">
+                <span class="course-banner__label">Included with</span>
+                <strong>CocoFlow plus · <a href="#">learn more</a></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course Content Section with Tabs -->
+      <section class="section section--tight">
+        <div class="container">
+          <!-- Tab Navigation -->
+          <div class="tabs" role="tablist" aria-label="Course information tabs">
+            <button class="tab is-active" type="button" data-target="course" role="tab" aria-selected="true">
+              Course
+            </button>
+            <button class="tab" type="button" data-target="outcomes" role="tab" aria-selected="false">
+              Outcomes
+            </button>
+            <button class="tab" type="button" data-target="teacher" role="tab" aria-selected="false">
+              Teacher
+            </button>
+            <button class="tab" type="button" data-target="reviews" role="tab" aria-selected="false">
+              Reviews
+            </button>
+          </div>
+
+          <!-- Tab Panel 1: Course Curriculum -->
+          <div class="tab-panel is-active" id="course" role="tabpanel" aria-labelledby="course-tab">
+            <div class="section__head">
+              <h2 class="section__title">Curriculum</h2>
+            </div>
+            <p class="section__sub">
+              This course is designed as a compact, practical workflow with clear milestones and skill-based lessons.
+            </p>
+
+            <!-- Course Structure Overview -->
+            <div class="curriculum">
+              <div class="curriculum__overview">
+                <div>
+                  <div class="curriculum__meta">Course structure</div>
+                  <strong>3 units · 12 lessons · 2h 20m total</strong>
+                </div>
+                <div>
+                  <div class="curriculum__meta">Focus skills</div>
+                  <strong>Agent design · Tool chaining · Deployment</strong>
+                </div>
+              </div>
+
+              <!-- Lesson Items List -->
+              <div class="lesson-list">
+                <article class="lesson-item">
+                  <div class="lesson-item__content">
+                    <div class="lesson-item__index">Lesson 1</div>
+                    <h3 class="lesson-item__title">Agent Fundamentals: Goals, Tools, and Prompts</h3>
+                    <p class="lesson-item__desc">
+                      Learn the core architecture of AI agents and how to build prompts that guide tool use.
+                    </p>
+                    <div class="lesson-item__tags">
+                      <span class="lesson-tag">Prompt engineering</span>
+                      <span class="lesson-tag">OpenAI API</span>
+                    </div>
+                  </div>
+                  <div class="lesson-item__duration">28 min</div>
+                </article>
+
+                <article class="lesson-item">
+                  <div class="lesson-item__content">
+                    <div class="lesson-item__index">Lesson 2</div>
+                    <h3 class="lesson-item__title">Tool Integration: Search, Docs, and Automation</h3>
+                    <p class="lesson-item__desc">
+                      Connect your agent to external tools and data sources for real-world workflows.
+                    </p>
+                    <div class="lesson-item__tags">
+                      <span class="lesson-tag">Tool chaining</span>
+                      <span class="lesson-tag">Automation</span>
+                    </div>
+                  </div>
+                  <div class="lesson-item__duration">32 min</div>
+                </article>
+
+                <article class="lesson-item">
+                  <div class="lesson-item__content">
+                    <div class="lesson-item__index">Lesson 3</div>
+                    <h3 class="lesson-item__title">Deployment & Monitoring for Production Agents</h3>
+                    <p class="lesson-item__desc">
+                      Deploy agent workflows, monitor results, and keep your system reliable at scale.
+                    </p>
+                    <div class="lesson-item__tags">
+                      <span class="lesson-tag">Deployment</span>
+                      <span class="lesson-tag">Monitoring</span>
+                    </div>
+                  </div>
+                  <div class="lesson-item__duration">30 min</div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Panel 2: Learning Outcomes -->
+          <div class="tab-panel" id="outcomes" role="tabpanel" aria-labelledby="outcomes-tab">
+            <div class="section__head">
+              <h2 class="section__title">Learning Outcomes</h2>
+            </div>
+            <div class="outcomes-grid">
+              <article class="outcome-card">
+                <h3>Receive a professional certificate</h3>
+                <p>
+                  Earn a course certificate that highlights your agent development skills and practical experience.
+                </p>
+              </article>
+              <article class="outcome-card">
+                <h3>Demonstrate technical proficiency</h3>
+                <p>
+                  Show employers that you can design, integrate, and maintain AI-driven agent workflows.
+                </p>
+              </article>
+              <article class="outcome-card">
+                <h3>Build real-world automation</h3>
+                <p>
+                  Gain hands-on experience creating agents that solve business problems and improve productivity.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Tab Panel 3: Teacher Information -->
+          <div class="tab-panel" id="teacher" role="tabpanel" aria-labelledby="teacher-tab">
+            <div class="section__head">
+              <h2 class="section__title">About the Teacher</h2>
+            </div>
+            <article class="teacher-card">
+              <div>
+                <div class="teacher-avatar">A</div>
+                <div class="teacher-name">Andrew Ng</div>
+                <div class="teacher-role">Instructor</div>
+                <div class="teacher-tags">
+                  <span class="apill">Stanford University</span>
+                  <span class="apill">DeepLearning.AI</span>
+                  <span class="apill">OpenAI Fellow</span>
+                </div>
+                <div class="social-links">
+                  <a class="social-link" href="#" aria-label="LinkedIn profile">LinkedIn</a>
+                  <a class="social-link" href="#" aria-label="Twitter profile">Twitter</a>
+                </div>
+              </div>
+              <div class="teacher-bio">
+                <p>
+                  Andrew Ng is a recognized AI leader with decades of experience building and teaching machine learning
+                  systems. He has led large-scale AI teams and helped companies deploy practical agent solutions in
+                  finance, healthcare, and education.
+                </p>
+                <p>
+                  He combines academic rigor with operational expertise, helping learners turn AI concepts into
+                  production-ready applications.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tab Panel 4: Student Testimonials -->
+          <div class="tab-panel" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+            <div class="section__head">
+              <h2 class="section__title">Student Testimonials</h2>
+            </div>
+            <div class="row row--tiles" aria-label="Student testimonials carousel">
+              <button class="row__nav row__nav--left" type="button" id="testimonialPrev" aria-label="Previous testimonial" data-row-nav="-1">
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M14.5 6.3a1 1 0 0 1 0 1.4L10.2 12l4.3 4.3a1 1 0 1 1-1.4 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.4 0Z" />
+                </svg>
+              </button>
+              <div class="row__viewport" id="testimonialViewport" tabindex="0" aria-label="Student reviews viewport">
+                <div class="row__track">
+                  <article class="testimonial-card">
+                    <div class="testimonial-meta">
+                      <div class="testimonial-avatar">L</div>
+                      <div>
+                        <strong>Li Wei</strong>
+                        <span>Hong Kong</span>
+                      </div>
+                    </div>
+                    <p>“This course helped me launch an automation agent that saves my team hours every week. Practical, up-to-date, and easy to follow.”</p>
+                  </article>
+                  <article class="testimonial-card">
+                    <div class="testimonial-meta">
+                      <div class="testimonial-avatar">M</div>
+                      <div>
+                        <strong>Mia Chen</strong>
+                        <span>San Francisco</span>
+                      </div>
+                    </div>
+                    <p>“The agent design lessons were eye-opening. I now feel confident building AI workflows for my product team.”</p>
+                  </article>
+                  <article class="testimonial-card">
+                    <div class="testimonial-meta">
+                      <div class="testimonial-avatar">K</div>
+                      <div>
+                        <strong>Kenji Sato</strong>
+                        <span>Tokyo</span>
+                      </div>
+                    </div>
+                    <p>“Great balance of concept and execution. I immediately applied the tool integration techniques in my startup.”</p>
+                  </article>
+                </div>
+              </div>
+              <button
+                class="row__nav row__nav--right"
+                type="button"
+                id="testimonialNext"
+                aria-label="Next testimonial"
+                data-row-nav="1"
+              >
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path
+                    d="M9.5 6.3a1 1 0 0 0 0 1.4l4.3 4.3l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+    <!-- Similar Courses Section -->
+    <div class="section__head section__head--center" style="margin-top: 32px;">
+            <h2 class="section__title">Similar Courses</h2>
+        <!-- Similar Courses Carousel -->
+          <div class="row row--tiles" data-row aria-label="Similar courses carousel">
+            <button
+              class="row__nav row__nav--left"
+              type="button"
+              aria-label="Scroll left through courses"
+              data-row-nav="-1"
+            >
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <path
+                  d="M14.5 6.3a1 1 0 0 1 0 1.4L10.2 12l4.3 4.3a1 1 0 1 1-1.4 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.4 0Z"
+                />
+              </svg>
+            </button>
+            <div class="row__viewport" data-row-viewport tabindex="0" aria-label="Similar courses viewport">
+              <div class="row__track">
+                 <!-- Course Card 1 -->
+                <article class="course-card" tabindex="0" aria-label="Course: What can ordinary people do with AI Agents">
+                  <div class="course-card__top">
+                    <div>
+                      <div class="course-card__picture">Recommended</div>
+                      <div class="course-card__name">What can ordinary people do with AI Agents</div>
+                      <div class="course-card__path">AI Agents · Inprovement</div>
+                    </div>
+                    <div class="course-card__logo" aria-label="Provider logo">
+                      <img
+                        src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/00atxywtfxvd/11pJTA8yOZPwVRMKnSKPRz/340cf59915e8ce0d3b993d39959972d6/eded33b5eb1694336861de4bfda6d36bf72b7780.png?auto=format%2Ccompress&w=48&h=48"
+                        width="28"
+                        height="28"
+                        alt="Microsoft logo"
+                      />
+                    </div>
+                  </div>
+                  <div class="course-card__metaRow">
+                    <div class="course-card__meta">1h50m · Beginner</div>
+                    <div class="course-card__meta">Updated 2026</div>
+                  </div>
+                </article>
+                
+                <!-- Course Card 2 -->
+                <article class="course-card" tabindex="0" aria-label="Course: AI Agent for Business">
+                  <div class="course-card__top">
+                    <div>
+                      <div class="course-card__picture">Recommended</div>
+                      <div class="course-card__name">AI Agent for Business</div>
+                      <div class="course-card__path">AI Agent · Business</div>
+                    </div>
+                    <div class="course-card__logo" aria-label="Provider logo">
+                      <img
+                        src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/00atxywtfxvd/88r0gwMY5y55z3J0h1T4M/e80fdcb65ff8681943c5394c670f6b7d/OAI_MVP_01_OpenAI_Logo_Black.png?auto=format%2Ccompress&w=48&h=48"
+                        width="28"
+                        height="28"
+                        alt="OpenAI logo"
+                      />
+                    </div>
+                  </div>
+                  <div class="course-card__metaRow">
+                    <div class="course-card__meta">4h · Intermediate</div>
+                    <div class="course-card__meta">Updated 2026</div>
+                  </div>
+                </article>
+
+                <!-- Course Card 3 -->
+                <article class="course-card" tabindex="0" aria-label="Course: Automating Workflows with AI">
+                  <div class="course-card__top">
+                    <div>
+                      <div class="course-card__picture">Recommended</div>
+                      <div class="course-card__name">Automating Workflows with AI</div>
+                      <div class="course-card__path">Workflow · Productivity</div>
+                    </div>
+                    <div class="course-card__logo" aria-label="Provider logo">
+                      <img
+                        src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/00atxywtfxvd/7iLJYdbTLExBFAgVoHe2Pc/1735062f2f3a6df1dca8cfd9f1815098/ibm-logo.png?auto=format%2Ccompress&w=48&h=48"
+                        width="28"
+                        height="28"
+                        alt="IBM logo"
+                      />
+                    </div>
+                  </div>
+                  <div class="course-card__metaRow">
+                    <div class="course-card__meta">5h · Beginner</div>
+                    <div class="course-card__meta">Updated 2026</div>
+                  </div>
+                </article>
+
+                <!-- Course Card 4 -->
+                <article class="course-card" tabindex="0" aria-label="Course: Deploying AI Agents Securely">
+                  <div class="course-card__top">
+                    <div>
+                      <div class="course-card__picture">Recommended</div>
+                      <div class="course-card__name">Deploying AI Agents Securely</div>
+                      <div class="course-card__path">Security · Deployment</div>
+                    </div>
+                    <div class="course-card__logo" aria-label="Provider logo">
+                      <img
+                        src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/00atxywtfxvd/11pJTA8yOZPwVRMKnSKPRz/340cf59915e8ce0d3b993d39959972d6/eded33b5eb1694336861de4bfda6d36bf72b7780.png?auto=format%2Ccompress&w=48&h=48"
+                        width="28"
+                        height="28"
+                        alt="Microsoft logo"
+                      />
+                    </div>
+                  </div>
+                  <div class="course-card__metaRow">
+                    <div class="course-card__meta">6h · Intermediate</div>
+                    <div class="course-card__meta">Updated 2026</div>
+                  </div>
+                </article>
+
+                <!-- Course Card 5 -->
+                <article class="course-card" tabindex="0" aria-label="Course: ChatGPT Prompt Engineering">
+                  <div class="course-card__top">
+                    <div>
+                      <div class="course-card__picture">Recommended</div>
+                      <div class="course-card__name">ChatGPT Prompt Engineering</div>
+                      <div class="course-card__path">Data · Prompt</div>
+                    </div>
+                    <div class="course-card__logo" aria-label="Provider logo">
+                      <img
+                        src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/00atxywtfxvd/11pJTA8yOZPwVRMKnSKPRz/340cf59915e8ce0d3b993d39959972d6/eded33b5eb1694336861de4bfda6d36bf72b7780.png?auto=format%2Ccompress&w=48&h=48"
+                        width="28"
+                        height="28"
+                        alt="Microsoft logo"
+                      />
+                    </div>
+                  </div>
+                  <div class="course-card__metaRow">
+                    <div class="course-card__meta">5h · Intermediate</div>
+                    <div class="course-card__meta">Updated 2025</div>
+                  </div>
+                </article>
+
+
+
+              </div>
+            </div>
+            <button
+              class="row__nav row__nav--right"
+              type="button"
+              aria-label="Scroll right through courses"
+              data-row-nav="1"
+            >
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <path
+                  d="M9.5 6.3a1 1 0 0 0 0 1.4l4.3 4.3l-4.3 4.3a1 1 0 1 0 1.4 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.4 0Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+    </div>
+
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Footer">
+      <div class="container footer__grid">
+        <section class="footer__col">
+          <div class="footer__title">CocoFlow</div>
+          <a class="footer__link" href="#" role="link">About</a>
+          <a class="footer__link" href="#" role="link">Social impact</a>
+          <a class="footer__link" href="#" role="link">Free courses</a>
+          <a class="footer__link" href="#" role="link">Share your learning story</a>
+        </section>
+
+        <section class="footer__col">
+          <div class="footer__title">Community</div>
+          <a class="footer__link" href="#" role="link">Learners</a>
+          <a class="footer__link" href="#" role="link">Partners</a>
+          <a class="footer__link" href="#" role="link">Beta testers</a>
+          <a class="footer__link" href="#" role="link">Blog</a>
+          <a class="footer__link" href="#" role="link">Partner blog</a>
+          <a class="footer__link" href="#" role="link">Engineering blog</a>
+        </section>
+
+        <section class="footer__col">
+          <div class="footer__title">More</div>
+          <a class="footer__link" href="#" role="link">Press</a>
+          <a class="footer__link" href="#" role="link">Investors</a>
+          <a class="footer__link" href="#" role="link">Terms</a>
+          <a class="footer__link" href="#" role="link">Privacy</a>
+          <a class="footer__link" href="#" role="link">Help</a>
+          <a class="footer__link" href="#" role="link">Contact</a>
+          <a class="footer__link" href="#" role="link">Cookie preferences</a>
+        </section>
+
+        <section class="footer__col footer__col--download">
+          <div class="store-btn" role="button" tabindex="0" aria-label="App Store">
+            <div class="store-btn__logo"></div>
+            <div class="store-btn__text">App Store</div>
+          </div>
+          <div class="store-btn" role="button" tabindex="0" aria-label="Google Play">
+            <div class="store-btn__logo">▶</div>
+            <div class="store-btn__text">Google Play</div>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__copyright">© 2026 CocoFlow. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="./course-detail.js"></script>
+  </body>
+</html>

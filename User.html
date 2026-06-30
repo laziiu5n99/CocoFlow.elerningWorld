@@ -1,0 +1,344 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CocoFlow · My Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+<!--顶部栏-->
+    <header class="topbar" id="topbar">
+      <div class="container topbar__inner topbar__inner--all">
+        <div class="navleft" aria-label="Global navigation">
+          <a class="brand brand--link" href="./index.html" aria-label="CocoFlow home">
+            <div class="brand__logo">CocoFlow</div>
+          </a>
+<!--导航栏-->
+          <nav class="menu" aria-label="Primary">
+            <div class="crumb">
+              <a class="crumb__link" href="./index.html">Explore</a>
+              <span class="crumb__sep">›</span>
+              <span class="crumb__current" aria-current="page">My Learning</span>
+            </div>
+          </nav>
+        </div>
+<!--搜索栏-->
+        <div class="topsearch" role="search" aria-label="Global course search">
+          <input
+            id="searchInput"
+            class="topsearch__input"
+            type="text"
+            placeholder="Search courses, skills, providers…"
+            autocomplete="off"
+          />
+          <button class="topsearch__btn" id="searchButton" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+              <path
+                d="M10.5 3a7.5 7.5 0 1 0 4.61 13.42l4.23 4.23a1 1 0 0 0 1.42-1.42l-4.23-4.23A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11a5.5 5.5 0 0 1 0-11Z"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="navright" aria-label="Account and utilities">
+          <button class="iconbtn" type="button" aria-label="Language">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon icon--muted">
+              <path
+                d="M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20Zm7.93 9h-3.17a15.7 15.7 0 0 0-1.13-5.02A8.02 8.02 0 0 1 19.93 11ZM12 4c.8 0 1.84 1.3 2.55 4H9.45C10.16 5.3 11.2 4 12 4ZM4.07 13h3.17c.22 1.78.68 3.52 1.13 5.02A8.02 8.02 0 0 1 4.07 13ZM7.24 11H4.07a8.02 8.02 0 0 1 4.3-5.02c-.45 1.5-.91 3.24-1.13 5.02Zm2.21 2h5.1c-.32 2.1-1.22 5-2.55 5c-1.33 0-2.23-2.9-2.55-5Zm7.31 0h3.17a8.02 8.02 0 0 1-4.3 5.02c.45-1.5.91-3.24 1.13-5.02Zm-7.31-2c.32-2.1 1.22-5 2.55-5c1.33 0 2.23 2.9 2.55 5h-5.1Z"
+              />
+            </svg>
+          </button>
+          <button class="iconbtn" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon icon--muted">
+              <path
+                d="M12 22a2.2 2.2 0 0 0 2.2-2.2h-4.4A2.2 2.2 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5-6.7V3a2 2 0 1 0-4 0v1.3A7 7 0 0 0 5 11v5l-1.6 1.6a1 1 0 0 0 .7 1.7h15.8a1 1 0 0 0 .7-1.7L19 16Z"
+              />
+            </svg>
+          </button>
+          <button class="avatar-btn" type="button" aria-label="User menu">
+            <div class="avatar" style="display: flex; justify-content: center; align-items: center;text-align: center;">A</div>
+          </button>
+        </div>
+      </div>
+    </header>
+
+
+
+
+    <!--主体内容-->
+    <main id="main">
+      <!--欢迎问候区-->
+      <section class="greeting-section">
+        <div class="container">
+          <div class="greeting-card">
+            <div class="greeting-content">
+              <h1 class="greeting-title">Welcome back, Alex!</h1>
+              <p class="greeting-subtitle">You have 2 courses in progress. Keep up the great work!</p>
+            </div>
+            <div class="greeting-stat">
+              <div class="stat-item">
+                <div class="stat-value">5</div>
+                <div class="stat-label">Total Courses</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">3</div>
+                <div class="stat-label">Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">2</div>
+                <div class="stat-label">In Progress</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--进行中课程板块-->
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__title">In Progress</div>
+          </div>
+
+          <div class="courses-grid" aria-label="In progress courses">
+                <article class="progress-card" tabindex="0">
+                  <div class="progress-card__cover">
+                    <div class="progress-card__label">In Progress</div>
+                  </div>
+                  <div class="progress-card__body">
+                    <h3 class="progress-card__title">AI for Business Fundamentals</h3>
+                    <div class="progress-bar">
+                      <div class="progress-bar__fill" style="width: 75%"></div>
+                    </div>
+                    <div class="progress-text">75% Complete</div>
+                    <button class="btn btn--secondary" type="button">Continue Learning</button>
+                  </div>
+                </article>
+
+                <article class="progress-card" tabindex="0">
+                  <div class="progress-card__cover">
+                    <div class="progress-card__label">In Progress</div>
+                  </div>
+                  <div class="progress-card__body">
+                    <h3 class="progress-card__title">Web Development Bootcamp</h3>
+                    <div class="progress-bar">
+                      <div class="progress-bar__fill" style="width: 30%"></div>
+                    </div>
+                    <div class="progress-text">30% Complete</div>
+                    <button class="btn btn--secondary" type="button">Continue Learning</button>
+                  </div>
+                </article>
+          </div>
+        </div>
+      </section>
+
+      <!--已完成课程板块-->
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__title">Completed</div>
+          </div>
+
+          <div class="courses-grid" aria-label="Completed courses">
+                <article class="completed-card" tabindex="0">
+                  <div class="completed-card__cover">
+                    <div class="completed-badge">✓ Completed</div>
+                  </div>
+                  <div class="completed-card__body">
+                    <h3 class="completed-card__title">Introduction to AI</h3>
+                    <div class="completed-info">
+                      <div class="info-row">
+                        <span class="info-label">Status:</span>
+                        <span class="info-value">Completed</span>
+                      </div>
+                      <div class="info-row">
+                        <span class="info-label">Grade:</span>
+                        <span class="info-value grade-a">A</span>
+                      </div>
+                    </div>
+                    <button class="btn btn--secondary btn--sm" type="button">View Details</button>
+                  </div>
+                </article>
+
+                <article class="completed-card" tabindex="0">
+                  <div class="completed-card__cover">
+                    <div class="completed-badge">✓ Completed</div>
+                  </div>
+                  <div class="completed-card__body">
+                    <h3 class="completed-card__title">Digital Marketing Basics</h3>
+                    <div class="completed-info">
+                      <div class="info-row">
+                        <span class="info-label">Status:</span>
+                        <span class="info-value">Completed</span>
+                      </div>
+                      <div class="info-row">
+                        <span class="info-label">Grade:</span>
+                        <span class="info-value grade-b">B+</span>
+                      </div>
+                    </div>
+                    <button class="btn btn--secondary btn--sm" type="button">View Details</button>
+                  </div>
+                </article>
+
+                <article class="completed-card" tabindex="0">
+                  <div class="completed-card__cover">
+                    <div class="completed-badge">✓ Completed</div>
+                  </div>
+                  <div class="completed-card__body">
+                    <h3 class="completed-card__title">Cloud Computing Essentials</h3>
+                    <div class="completed-info">
+                      <div class="info-row">
+                        <span class="info-label">Status:</span>
+                        <span class="info-value">Completed</span>
+                      </div>
+                      <div class="info-row">
+                        <span class="info-label">Grade:</span>
+                        <span class="info-value grade-b">B</span>
+                      </div>
+                    </div>
+                    <button class="btn btn--secondary btn--sm" type="button">View Details</button>
+                  </div>
+                </article>
+          </div>
+
+          <div class="load-more-container">
+            <button class="load-more-btn" type="button" aria-label="Load more completed courses">
+              <svg viewBox="0 0 24 24" class="icon">
+                <path d="M7 10l5 5 5-5z"/>
+              </svg>
+              Load More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!--个性化推荐课程板块-->
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__title">Recommended for You</div>
+              <div class="section__subtitle">Based on your interest in AI and Data Science</div>
+            </div>
+          </div>
+
+          <div class="courses-grid" aria-label="Recommended courses">
+                <article class="recommended-card" tabindex="0">
+                  <div class="recommended-card__cover">
+                    <div class="recommended-card__badge">Recommended</div>
+                  </div>
+                  <div class="recommended-card__body">
+                    <h3 class="recommended-card__title">Advanced Machine Learning</h3>
+                    <p class="recommended-card__desc">Deep dive into neural networks and advanced ML techniques with real-world projects.</p>
+                  </div>
+                </article>
+
+                <article class="recommended-card" tabindex="0">
+                  <div class="recommended-card__cover">
+                    <div class="recommended-card__badge">Recommended</div>
+                  </div>
+                  <div class="recommended-card__body">
+                    <h3 class="recommended-card__title">NLP for Developers</h3>
+                    <p class="recommended-card__desc">Learn Natural Language Processing and build intelligent text analysis applications.</p>
+                  </div>
+                </article>
+
+                <article class="recommended-card" tabindex="0">
+                  <div class="recommended-card__cover">
+                    <div class="recommended-card__badge">Recommended</div>
+                  </div>
+                  <div class="recommended-card__body">
+                    <h3 class="recommended-card__title">AI Ethics & Responsible AI</h3>
+                    <p class="recommended-card__desc">Understand the ethical implications and best practices for deploying AI systems responsibly.</p>
+                  </div>
+                </article>
+
+                <article class="recommended-card" tabindex="0">
+                  <div class="recommended-card__cover">
+                    <div class="recommended-card__badge">Recommended</div>
+                  </div>
+                  <div class="recommended-card__body">
+                    <h3 class="recommended-card__title">Big Data Analytics</h3>
+                    <p class="recommended-card__desc">Master big data technologies and learn to process massive datasets efficiently.</p>
+                  </div>
+                </article>
+
+                <article class="recommended-card" tabindex="0">
+                  <div class="recommended-card__cover">
+                    <div class="recommended-card__badge">Recommended</div>
+                  </div>
+                  <div class="recommended-card__body">
+                    <h3 class="recommended-card__title">Computer Vision Mastery</h3>
+                    <p class="recommended-card__desc">Build powerful vision models for image recognition, detection, and segmentation tasks.</p>
+                  </div>
+                </article>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!--底部栏-->
+    <footer class="footer" aria-label="Footer">
+      <div class="container footer__grid">
+        <section class="footer__col">
+          <div class="footer__title">CocoFlow</div>
+          <a class="footer__link" href="#" role="link">About</a>
+          <a class="footer__link" href="#" role="link">Social impact</a>
+          <a class="footer__link" href="#" role="link">Free courses</a>
+          <a class="footer__link" href="#" role="link">Share your learning story</a>
+        </section>
+
+        <section class="footer__col">
+          <div class="footer__title">Community</div>
+          <a class="footer__link" href="#" role="link">Learners</a>
+          <a class="footer__link" href="#" role="link">Partners</a>
+          <a class="footer__link" href="#" role="link">Beta testers</a>
+          <a class="footer__link" href="#" role="link">Blog</a>
+          <a class="footer__link" href="#" role="link">Partner blog</a>
+          <a class="footer__link" href="#" role="link">Engineering blog</a>
+        </section>
+
+        <section class="footer__col">
+          <div class="footer__title">More</div>
+          <a class="footer__link" href="#" role="link">Press</a>
+          <a class="footer__link" href="#" role="link">Investors</a>
+          <a class="footer__link" href="#" role="link">Terms</a>
+          <a class="footer__link" href="#" role="link">Privacy</a>
+          <a class="footer__link" href="#" role="link">Help</a>
+          <a class="footer__link" href="#" role="link">Contact</a>
+          <a class="footer__link" href="#" role="link">Cookie preferences</a>
+        </section>
+
+        <section class="footer__col footer__col--download">
+          <div class="store-btn" role="button" tabindex="0" aria-label="App Store">
+            <div class="store-btn__logo"></div>
+            <div class="store-btn__text">App Store</div>
+          </div>
+          <div class="store-btn" role="button" tabindex="0" aria-label="Google Play">
+            <div class="store-btn__logo">▶</div>
+            <div class="store-btn__text">Google Play</div>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__copyright">© 2026 CocoFlow. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./main.js"></script>
+    <script src="./user.js"></script>
+  </body>
+</html>
